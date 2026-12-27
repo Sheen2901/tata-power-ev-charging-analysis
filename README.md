@@ -4,10 +4,10 @@
 An end-to-end 4-page interactive Excel dashboard and executive presentation analyzing Tata Power's Bengaluru EV charging network. This project evaluates charging demand, station utilization, customer segmentation, and expansion profitability across **114,000 charging sessions**, **65 operational stations**, **8,000 active customers**, **18 districts**, and **98 proposed ROI projects**.
 
 ## Repository Contents
-* **[Interactive Excel Dashboard](dashboard)** — 4-page interactive workbook featuring Pivot Tables, PivotCharts, Slicers, Timelines, Calculated Fields, and Power Query modeling
-* **[Executive Presentation (PDF Preview)](presentation/Tata_Power_EV_Presentation.pdf)** | **[Editable Slide Deck (PPTX)](presentation/Tata_Power_EV_Presentation.pptx)** — Problem-by-problem business answers, KPIs, and strategic expansion recommendations
-* **[Raw Datasets](dataset/)** — 5 relational tables used to build the data model and analysis
-* **[Dashboard Visuals](images/)** — High-resolution screenshots of all four dashboard pages
+* **[Interactive Excel Dashboard](dashboard)** : 4-page interactive workbook featuring Pivot Tables, PivotCharts, Slicers, Timelines, Calculated Fields, and Power Query modeling
+* **[Executive Presentation (PDF Preview)](presentation)** :Problem-by-problem business answers, KPIs, and strategic expansion recommendations
+* **[Raw Datasets](dataset)** : 5 relational tables used to build the data model and analysis
+* **[Dashboard Visuals](images)** : High-resolution screenshots of all four dashboard pages
 
 ## Dataset Overview
 The analysis integrates five relational datasets from the Bengaluru EV charging ecosystem:
