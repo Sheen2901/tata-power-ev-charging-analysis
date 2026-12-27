@@ -40,16 +40,16 @@ The analysis integrates five relational datasets from the Bengaluru EV charging 
 ## Dashboard Previews
 
 ### Page 1: Business & Usage Overview
-![Business and Usage Overview](images/chart1.png)
+![Business and Usage Overview](images/chart1.png.png)
 
 ### Page 2: Station Utilization & Operational Efficiency
-![Station Utilization and Operational Efficiency](images/chart2.png)
+![Station Utilization and Operational Efficiency](images/chart2.png.png)
 
 ### Page 3: Customer & Demand Behavior
-![Customer and Demand Behavior](images/chart3.png)
+![Customer and Demand Behavior](images/chart3.png.png)
 
 ### Page 4: Financial Performance & Expansion Strategy (ROI Focus)
-![Financial Performance and Expansion Strategy](images/chart4.png)
+![Financial Performance and Expansion Strategy](images/chart4.png.png)
 
 ## How to Explore the Dashboard
 1. Open the `dashboard/` folder and click **Download raw file** on `Tata_Power_EV_Dashboard.xlsx` (GitHub does not render live Excel macros/slicers in the browser).
